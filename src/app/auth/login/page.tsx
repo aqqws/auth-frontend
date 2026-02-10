@@ -51,7 +51,7 @@ const Login = () => {
         },
         credentials: 'include',
         body: JSON.stringify({
-          email: formData.login,
+          login: formData.login,
           password: formData.password
         }),  
       });
