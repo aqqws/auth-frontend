@@ -44,7 +44,7 @@ const Login = () => {
 
         return;
       }
-      const response = await fetch('http://localhost:8080/api/auth/login', {
+      const response = await fetch('http://localhost:8080/auth/login', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -103,14 +103,14 @@ const Login = () => {
               </div>
             </div>
             <div className="registry__method">
-              <a href="http://localhost:8080/v1/auth/login/github" className="auth-method">
+              <a href="http://localhost:8080/auth/login/github" className="auth-method">
                 <img
                     src="https://static.vecteezy.com/system/resources/thumbnails/016/833/872/small_2x/github-logo-git-hub-icon-on-white-background-free-vector.jpg"
                     alt="GitLogo"
                     className="log__photo"
                 />
               </a>
-              <a  href="http://localhost:8080/v1/auth/login/google" className="auth-method">
+              <a  href="http://localhost:8080/auth/login/google" className="auth-method">
                 <img
                     src="https://static.vecteezy.com/system/resources/previews/022/613/027/large_2x/google-icon-logo-symbol-free-png.png"
                     alt="GoogleLogo"

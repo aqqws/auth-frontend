@@ -2,7 +2,7 @@
 
 async function onLoadFetch(): Promise<void> {
     try {
-        const response = await fetch('http://localhost:8080/api/user/me', {
+        const response = await fetch('http://localhost:8080/user/me', {
             method: 'GET',
             headers: {
                 'Content-Type': 'application/json',
@@ -14,7 +14,7 @@ async function onLoadFetch(): Promise<void> {
         if (response.ok) {
             window.location.href = 'http://localhost:3001/dashboard';
         } else if (response.status === 401) {
-            const refreshResponse = await fetch('http://localhost:8080/api/auth/refresh', {
+            const refreshResponse = await fetch('http://localhost:8080/auth/refresh', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
@@ -27,7 +27,7 @@ async function onLoadFetch(): Promise<void> {
             });
 
             if (refreshResponse.ok) {
-                const meResponse = await fetch('http://localhost:8080/api/user/me', {
+                const meResponse = await fetch('http://localhost:8080/user/me', {
                     method: 'GET',
                     headers: {
                         'Content-Type': 'application/json',
