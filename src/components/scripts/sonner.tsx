@@ -29,9 +29,9 @@ const notify = (state: string, message: string): void => {
 
             </div>,
             {
-                position: "top-center",
+                position: "bottom-right",
                 style: {
-                    background: 'radial-gradient(ellipse farthest-corner at top right, #f2695a 3%, #252726 44%, #1f1f1f 74%)',
+                    background: 'radial-gradient(ellipse farthest-corner at top right, #f98058 0%, #f2f2f2 53%)',
                     border: 'none',
                     height: '90px',
                     borderRadius: '15px',
@@ -53,9 +53,9 @@ const notify = (state: string, message: string): void => {
 
             </div>,
             {
-                position: "top-center",
+                position: "bottom-right",
                 style: {
-                    background: 'radial-gradient(ellipse farthest-corner at top right, #84dcc5 3%, #252726 44%, #1f1f1f 74%)',
+                    background: 'radial-gradient(ellipse farthest-corner at top right, #90f46c 0%, #f2f2f2 53%)',
                     border: 'none',
                     height: '90px',
                     borderRadius: '15px',
@@ -79,9 +79,9 @@ const notify = (state: string, message: string): void => {
 
             </div>,
             {
-                position: "top-center",
+                position: "bottom-right",
                 style: {
-                    background: 'radial-gradient(ellipse farthest-corner at top right, #f2e55a 3%, #252726 44%, #1f1f1f 74%)',
+                    background: 'radial-gradient(ellipse farthest-corner at top right, #f0ea38 0%, #f2f2f2 53%)',
                     border: 'none',
                     height: '90px',
                     borderRadius: '15px',

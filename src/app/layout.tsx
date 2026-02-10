@@ -1,12 +1,16 @@
 import type { Metadata } from "next";
 import { Rubik } from "next/font/google";
+import { Orbitron } from "next/font/google";
 import "./globals.css";
 
 const rubik = Rubik({
   variable: "--font-rubick",
   subsets: ["latin"],
 });
-
+const orbitron = Orbitron({
+  variable: "--font-orbitron",
+  subsets: ["latin"],
+});
 
 export const metadata: Metadata = {
   title: "Create Next App",

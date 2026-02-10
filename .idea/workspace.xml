@@ -4,7 +4,29 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9a02f7b0-aa61-438d-b3ea-8c3a15685bc0" name="Changes" comment="first commit" />
+    <list default="true" id="9a02f7b0-aa61-438d-b3ea-8c3a15685bc0" name="Changes" comment="first commit">
+      <change afterPath="$PROJECT_DIR$/src/middleware.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/auth/login/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/auth/login/page.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/auth/register/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/auth/register/page.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/error/page.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/globals.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/globals.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/layout.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/layout.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/not-found/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/not-found/page.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/img/3c37f252a137532052162372e221d04e.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/img/80cffb96b8da84a3d9d5e6b25ed23ef4.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/img/abstract-97-background-wallpaper-gradient_792836-186753.avif" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/img/abstract-99-background-wallpaper-gradient_792836-187191.avif" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/img/abstract-green-black-gradient-background_1189569-2748.avif" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/img/anime-style-mountains-landscape_23-2151135275.avif" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/img/red-color-gradient-background-eps-vector-versatile-design_660762-5430.avif" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/scripts/authFetch.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/scripts/authFetch.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/scripts/sonner.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/scripts/sonner.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/styles/notify.module.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/styles/notify.module.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/styles/undef.module.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/styles/undef.module.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/ui/button.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/ui/button.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/ui/input.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/ui/input.tsx" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -19,10 +41,10 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="TypeScript File" />
         <option value="CSS File" />
         <option value="TypeScript JSX File" />
         <option value="Dockerfile" />
+        <option value="TypeScript File" />
       </list>
     </option>
   </component>
@@ -66,10 +88,11 @@
 }</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\sokov\lepis\src" />
+      <recent name="C:\Users\sokov\lepis" />
       <recent name="C:\Users\sokov\lepis\src\app" />
       <recent name="C:\Users\sokov\lepis\src\components\styles" />
       <recent name="C:\Users\sokov\lepis\src\components\scripts" />
-      <recent name="C:\Users\sokov\lepis\src\app\auth\login" />
     </key>
   </component>
   <component name="RunManager" selected="npm.Next.js: server-side">
@@ -119,7 +142,14 @@
       <workItem from="1770028864102" duration="1216000" />
       <workItem from="1770151650041" duration="5830000" />
       <workItem from="1770197250176" duration="13724000" />
-      <workItem from="1770294636362" duration="3086000" />
+      <workItem from="1770294636362" duration="4869000" />
+      <workItem from="1770466413348" duration="2568000" />
+      <workItem from="1770502253741" duration="8047000" />
+      <workItem from="1770560689377" duration="5842000" />
+      <workItem from="1770585758128" duration="6323000" />
+      <workItem from="1770609908427" duration="1849000" />
+      <workItem from="1770697071806" duration="6374000" />
+      <workItem from="1770725723055" duration="2643000" />
     </task>
     <task id="LOCAL-00001" summary=".">
       <option name="closed" value="true" />
